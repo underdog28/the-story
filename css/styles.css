@@ -1,0 +1,1090 @@
+/* =========================================
+   OUR STORY
+   COMPLETE STYLESHEET
+   ========================================= */
+
+
+/* =========================================
+   RESET
+   ========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    width: 100%;
+    min-height: 100%;
+}
+
+body {
+    width: 100%;
+    min-height: 100%;
+    margin: 0;
+
+    font-family:
+        "DM Sans",
+        "Segoe UI",
+        Arial,
+        sans-serif;
+
+    color: #5b4a32;
+}
+
+
+/* =========================================
+   PAGE 1
+   ========================================= */
+
+.meeting-page {
+    position: relative;
+
+    width: 100vw;
+    height: 100vh;
+
+    overflow: hidden;
+
+    background:
+        radial-gradient(
+            circle at center,
+            #fff9da 0%,
+            #f8edb8 55%,
+            #f3df96 100%
+        );
+}
+
+
+/* =========================================
+   PAGE 1 — TOP MESSAGE
+   ========================================= */
+
+.page-message {
+    position: absolute;
+
+    top: 7%;
+    left: 50%;
+
+    width: 90%;
+
+    transform: translateX(-50%);
+
+    text-align: center;
+
+    z-index: 20;
+
+    opacity: 0;
+}
+
+.page-message p {
+    font-family:
+        "Palatino Linotype",
+        "Book Antiqua",
+        Palatino,
+        Georgia,
+        serif;
+
+    font-size: clamp(
+        28px,
+        4vw,
+        30px
+    );
+
+    font-weight: 70;
+
+    line-height: 1.25;
+
+    color: #5b4a32;
+}
+
+
+/* =========================================
+   PAGE 1 — CHARACTERS
+   ========================================= */
+
+.characters {
+    position: absolute;
+
+    left: 0;
+    right: 0;
+    bottom: 0;
+
+    width: 100%;
+    height: 78%;
+
+    overflow: visible;
+}
+
+.character {
+    position: absolute;
+
+    bottom: 0;
+
+    height: auto;
+
+    display: block;
+
+    z-index: 5;
+
+    user-select: none;
+
+    will-change: left, right;
+}
+
+
+/* GIRL */
+
+.character-me {
+    left: -5%;
+
+    width: min(27vw, 400px);
+}
+
+
+/* BOY — TALLER */
+
+.character-boyfriend {
+    right: -5%;
+
+    width: min(29vw, 420px);
+}
+
+
+/* =========================================
+   PAGE 1 — RED THREAD
+   ========================================= */
+
+.red-string {
+    position: absolute;
+
+    top: 55%;
+    left: 18%;
+
+    width: 64%;
+    height: 18px;
+
+    z-index: 3;
+
+    pointer-events: none;
+
+    background: none;
+
+    box-shadow: none;
+
+    transition:
+        opacity 0.6s ease;
+}
+
+.red-string::before {
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+    right: 0;
+
+    top: 50%;
+
+    height: 2px;
+
+    transform: translateY(-50%);
+
+    background: #a83d45;
+
+    border-radius: 50%;
+
+    box-shadow:
+        0 0 3px rgba(
+            168,
+            61,
+            69,
+            0.25
+        );
+}
+
+
+/* =========================================
+   PAGE 1 — HEART
+   ========================================= */
+
+.heart {
+    position: absolute;
+
+    left: 48%;
+    top: 48%;
+
+    transform:
+        translate(-50%, -50%)
+        scale(0);
+
+    font-size: 42px;
+
+    color: #c96f68;
+
+    opacity: 0;
+
+    z-index: 30;
+
+    transition:
+        opacity 0.5s ease,
+        transform 0.5s ease;
+}
+
+
+/* =========================================
+   PAGE 1 — NEXT LINK
+   ========================================= */
+
+.next-link {
+    position: absolute;
+
+    right: 40px;
+    bottom: 35px;
+
+    z-index: 40;
+
+    color: #5b4a32;
+
+    text-decoration: none;
+
+    font-family:
+        "DM Sans",
+        "Segoe UI",
+        Arial,
+        sans-serif;
+
+    font-size: 15px;
+
+    font-weight: 600;
+
+    opacity: 0;
+
+    pointer-events: none;
+
+    transition:
+        opacity 0.6s ease,
+        transform 0.3s ease;
+}
+
+.next-link:hover {
+    transform: translateX(5px);
+}
+
+
+/* =========================================
+   PAGE 2 — STORY PAGE
+   ========================================= */
+
+.story-page {
+    position: relative;
+
+    width: 100vw;
+    height: 100vh;
+
+    overflow-x: hidden;
+    overflow-y: auto;
+
+    padding:
+        8vh
+        20px
+        110px;
+
+    background:
+        radial-gradient(
+            circle at center,
+            #fff9da 0%,
+            #f8edb8 55%,
+            #f3df96 100%
+        );
+
+    color: #5b4a32;
+}
+
+
+/* =========================================
+   STORY CONTENT
+   ========================================= */
+
+.story-content {
+    width: min(850px, 90%);
+
+    margin:
+        5vh
+        auto
+        0;
+
+    text-align: center;
+
+    color: #5b4a32;
+}
+
+
+/* =========================================
+   STORY LABEL
+   ========================================= */
+
+.story-label {
+    margin-bottom: 18px;
+
+    font-family:
+        "Palatino Linotype",
+        "Book Antiqua",
+        Palatino,
+        Georgia,
+        serif;
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+    letter-spacing: 3px;
+
+    color: #9b7b55;
+}
+
+
+/* =========================================
+   STORY TITLE
+   ========================================= */
+
+.story-content h1 {
+    margin-bottom: 35px;
+
+    font-family:
+        "Palatino Linotype",
+        "Book Antiqua",
+        Palatino,
+        Georgia,
+        serif;
+
+    font-size: clamp(
+        55px,
+        7vw,
+        50px
+    );
+
+    font-weight: 60;
+
+    line-height: 1.1;
+
+    color: #5b4a32;
+}
+
+
+/* =========================================
+   STORY TEXT
+   ========================================= */
+
+.story-text {
+    width: 100%;
+    max-width: 700px;
+
+    margin: 0 auto;
+
+    font-family:
+        "Palatino Linotype",
+        "Book Antiqua",
+        Palatino,
+        Georgia,
+        serif;
+
+    font-size: clamp(
+        18px,
+        2vw,
+        22px
+    );
+
+    font-weight: 500;
+
+    line-height: 1.7;
+
+    color: #6b563b;
+}
+
+
+/* INDIVIDUAL STORY LINES */
+
+.story-text p {
+    margin-bottom: 18px;
+}
+
+
+/* IMPORTANT STORY LINES */
+
+.story-text strong {
+    font-weight: 700;
+
+    color: #5b4a32;
+}
+
+
+/* =========================================
+   PAGE 2 — SECRET LINK
+   ========================================= */
+
+.story-link {
+    display: block;
+
+    width: min(850px, 90%);
+
+    margin:
+        45px
+        auto
+        20px;
+
+    text-align: right;
+
+    color: #5b4a32;
+
+    text-decoration: none;
+
+    font-family:
+        "DM Sans",
+        "Segoe UI",
+        Arial,
+        sans-serif;
+
+    font-size: 15px;
+
+    font-weight: 600;
+
+    transition:
+        transform 0.3s ease;
+}
+
+.story-link:hover {
+    transform: translateX(5px);
+}
+
+
+/* =========================================
+   PAGE 3 — SECRET PAGE
+   ========================================= */
+
+.secret-page {
+    width: 100vw;
+    height: 100vh;
+
+    overflow-x: hidden;
+    overflow-y: auto;
+
+    background:
+        radial-gradient(
+            circle at center,
+            #fff9da 0%,
+            #f8edb8 55%,
+            #f3df96 100%
+        );
+
+    color: #5b4a32;
+}
+
+
+/* =========================================
+   PASSWORD SCREEN
+   ========================================= */
+
+.password-screen {
+    width: 100%;
+    min-height: 100vh;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    padding:
+        60px
+        20px;
+}
+
+
+.secret-box {
+    width: min(450px, 90%);
+
+    text-align: center;
+
+    font-family:
+        "DM Sans",
+        "Segoe UI",
+        Arial,
+        sans-serif;
+}
+
+
+/* =========================================
+   SECRET LABEL
+   ========================================= */
+
+.secret-label {
+    margin-bottom: 18px;
+
+    font-family:
+        "DM Sans",
+        "Segoe UI",
+        Arial,
+        sans-serif;
+
+    font-size: 11px;
+
+    font-weight: 600;
+
+    letter-spacing: 4px;
+
+    color: #9b7b55;
+}
+
+
+/* =========================================
+   SECRET TITLE
+   ========================================= */
+
+.secret-box h1 {
+    margin-bottom: 15px;
+
+    font-family:
+        "Palatino Linotype",
+        "Book Antiqua",
+        Palatino,
+        Georgia,
+        serif;
+
+    font-size: clamp(
+        38px,
+        5vw,
+        27px
+    );
+
+    font-weight: 90;
+
+    line-height: 1.15;
+}
+
+
+/* =========================================
+   PASSWORD HINT
+   ========================================= */
+
+.password-hint {
+    margin-bottom: 25px;
+
+    font-family:
+        "DM Sans",
+        "Segoe UI",
+        Arial,
+        sans-serif;
+
+    font-size: 15px;
+
+    font-weight: 500;
+
+    color: #6b563b;
+}
+
+
+/* =========================================
+   PASSWORD DISPLAY
+   ========================================= */
+
+.password-display {
+    width: 280px;
+
+    min-height: 45px;
+
+    margin:
+        0
+        auto
+        22px;
+
+    font-family:
+        "DM Sans",
+        "Segoe UI",
+        Arial,
+        sans-serif;
+
+    font-size: 23px;
+
+    font-weight: 600;
+
+    letter-spacing: 8px;
+
+    color: #5b4a32;
+
+    border-bottom:
+        1px solid
+        rgba(
+            91,
+            74,
+            50,
+            0.35
+        );
+}
+
+
+/* =========================================
+   KEYPAD
+   ========================================= */
+
+.keypad {
+    width: 280px;
+
+    margin: 0 auto;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 10px;
+}
+
+
+/* =========================================
+   KEYPAD — TEXT ONLY
+   ========================================= */
+
+.key {
+    height: 50px;
+
+    padding: 0;
+
+    border: none;
+
+    outline: none;
+
+    background: transparent;
+
+    color: #5b4a32;
+
+    font-family:
+        "DM Sans",
+        "Segoe UI",
+        Arial,
+        sans-serif;
+
+    font-size: 19px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition:
+        transform 0.2s ease,
+        opacity 0.2s ease;
+}
+
+.key:hover {
+    background: transparent;
+
+    transform: translateY(-2px);
+
+    opacity: 0.6;
+}
+
+.key:active {
+    transform: scale(0.9);
+}
+
+
+/* CLEAR + ENTER */
+
+.key.clear {
+    font-family:
+        "DM Sans",
+        "Segoe UI",
+        Arial,
+        sans-serif;
+
+    font-size: 11px;
+
+    font-weight: 700;
+
+    letter-spacing: 1px;
+
+    text-transform: uppercase;
+}
+
+
+/* =========================================
+   PASSWORD MESSAGE
+   ========================================= */
+
+.password-message {
+    min-height: 25px;
+
+    margin-top: 18px;
+
+    font-family:
+        "DM Sans",
+        "Segoe UI",
+        Arial,
+        sans-serif;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    color: #a83d45;
+
+    transition:
+        font-size 0.3s ease;
+}
+
+
+/* =========================================
+   LOCK MESSAGE
+   ========================================= */
+
+.lock-message {
+    display: none;
+
+    margin-top: 20px;
+
+    font-family:
+        "DM Sans",
+        "Segoe UI",
+        Arial,
+        sans-serif;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    color: #a83d45;
+}
+
+
+/* =========================================
+   SECRET CONTENT
+   ========================================= */
+
+.secret-content {
+    width: 100%;
+    min-height: 100vh;
+
+    display: none;
+
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    padding:
+        40px
+        20px;
+
+    font-family:
+        "DM Sans",
+        "Segoe UI",
+        Arial,
+        sans-serif;
+}
+
+.secret-content h1 {
+    margin-bottom: 25px;
+
+    font-family:
+        "Palatino Linotype",
+        "Book Antiqua",
+        Palatino,
+        Georgia,
+        serif;
+
+    font-size: clamp(
+        55px,
+        7vw,
+        85px
+    );
+
+    font-weight: 600;
+
+    color: #5b4a32;
+}
+
+.secret-content p {
+    font-family:
+        "Palatino Linotype",
+        "Book Antiqua",
+        Palatino,
+        Georgia,
+        serif;
+
+    font-size: 21px;
+
+    font-weight: 500;
+
+    color: #6b563b;
+}
+
+
+/* =========================================
+   MOBILE
+   ========================================= */
+
+@media (max-width: 700px) {
+
+    /* =====================================
+       PAGE 1
+       ===================================== */
+
+    .meeting-page {
+        height: 100vh;
+
+        overflow: hidden;
+    }
+
+    .page-message {
+        top: 5%;
+    }
+
+    .page-message p {
+        font-size: 28px;
+
+        line-height: 1.25;
+    }
+
+    .characters {
+        height: 72%;
+    }
+
+    .character-me {
+        width: 30vw;
+        left: -3%;
+    }
+
+    .character-boyfriend {
+        width: 33vw;
+        right: -3%;
+    }
+
+
+    /* NO RED THREAD ON MOBILE */
+
+    .red-string {
+        display: none;
+    }
+
+    .next-link {
+        right: 18px;
+
+        bottom: 20px;
+
+        font-size: 13px;
+    }
+
+
+    /* =====================================
+       PAGE 2
+       ===================================== */
+
+    .story-page {
+        width: 100vw;
+
+        height: 100vh;
+
+        min-height: 0;
+
+        overflow-x: hidden;
+        overflow-y: auto;
+
+        -webkit-overflow-scrolling: touch;
+
+        padding:
+            55px
+            18px
+            90px;
+    }
+
+    .story-content {
+        width: 92%;
+
+        margin:
+            0
+            auto;
+    }
+
+    .story-label {
+        margin-bottom: 12px;
+
+        font-size: 11px;
+
+        letter-spacing: 2px;
+    }
+
+    .story-content h1 {
+        margin-bottom: 25px;
+
+        font-size: 21px;
+
+        line-height: 1.05;
+    }
+
+    .story-text {
+        width: 100%;
+
+        max-width: none;
+
+        font-size: 13px;
+
+        line-height: 1.65;
+    }
+
+    .story-text p {
+        margin-bottom: 19px;
+    }
+
+
+    /* LINK IS BELOW STORY */
+
+    .story-link {
+        position: static;
+
+        width: 92%;
+
+        margin:
+            40px
+            auto
+            30px;
+
+        text-align: right;
+
+        font-size: 13px;
+    }
+
+
+    /* =====================================
+       PAGE 3
+       ===================================== */
+
+    .secret-page {
+        width: 100vw;
+
+        height: 100vh;
+
+        min-height: 0;
+
+        overflow-x: hidden;
+        overflow-y: auto;
+
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .password-screen {
+        width: 100%;
+
+        min-height: 100vh;
+
+        height: auto;
+
+        display: flex;
+
+        align-items: flex-start;
+        justify-content: center;
+
+        padding:
+            55px
+            20px
+            60px;
+    }
+
+    .secret-box {
+        width: 92%;
+
+        margin:
+            0
+            auto;
+    }
+
+    .secret-label {
+        margin-bottom: 12px;
+
+        font-size: 11px;
+
+        letter-spacing: 2.5px;
+    }
+
+    .secret-box h1 {
+        margin-bottom: 12px;
+
+        font-size: 23px;
+
+        line-height: 1.15;
+    }
+
+    .password-hint {
+        margin-bottom: 18px;
+
+        font-size: 14px;
+    }
+
+    .password-display {
+        width: 250px;
+
+        min-height: 40px;
+
+        margin-bottom: 16px;
+
+        font-size: 21px;
+
+        letter-spacing: 7px;
+    }
+
+    .keypad {
+        width: 250px;
+
+        gap: 7px;
+    }
+
+    .key {
+        height: 44px;
+
+        font-size: 18px;
+    }
+
+    .key.clear {
+        font-size: 10px;
+
+        letter-spacing: 0.5px;
+    }
+
+    .password-message {
+        margin-top: 12px;
+
+        font-size: 12px;
+    }
+
+    .lock-message {
+        margin-top: 12px;
+
+        font-size: 12px;
+    }
+
+
+    /* SECRET CONTENT */
+
+    .secret-content {
+        min-height: 100vh;
+
+        height: auto;
+
+        padding:
+            40px
+            18px;
+    }
+
+    .secret-content h1 {
+        font-size: 45px;
+
+        line-height: 1.05;
+    }
+
+    .secret-content p {
+        font-size: 18px;
+
+        line-height: 1.5;
+    }
+
+}
